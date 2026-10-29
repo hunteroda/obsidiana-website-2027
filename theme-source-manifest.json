@@ -1,0 +1,92 @@
+{
+  "source": "Authorized read-only capture of active obsidiana theme through WordPress Theme File Editor",
+  "capturedOn": "2026-10-28",
+  "includesDatabase": false,
+  "includesUploads": false,
+  "files": [
+    {
+      "file": "style.css",
+      "themePath": "style.css",
+      "bytes": 419,
+      "sha256": "924c45e86b68116b4eff83ffbf972aaf3b30115e3b6362e1432002eea4dce0de"
+    },
+    {
+      "file": "functions.php",
+      "themePath": "functions.php",
+      "bytes": 2398,
+      "sha256": "8af48597dfc8d34f7aa676dd7d076d14fb3aed45ee4c0a53882b7dab48df2f47"
+    },
+    {
+      "file": "theme-obsidiana.css",
+      "themePath": "assets/css/obsidiana.css",
+      "bytes": 29861,
+      "sha256": "396a3746c4f4ff271fd6268d94cffe3bc9a38c07cef0f09dd32216a9e1c576c0"
+    },
+    {
+      "file": "theme-main.js",
+      "themePath": "assets/js/main.js",
+      "bytes": 7446,
+      "sha256": "d2d7e44e2acd0f4564093acae83e57e87cd085bdf2607f25a9f5627a6ef4dd81"
+    },
+    {
+      "file": "footer.php",
+      "themePath": "footer.php",
+      "bytes": 1733,
+      "sha256": "7987f4e5817e16321a5dde97c7989f949803637bd1f24009caa630da616c0c44"
+    },
+    {
+      "file": "front-page.php",
+      "themePath": "front-page.php",
+      "bytes": 6383,
+      "sha256": "3bbbae5ae5ef1b25078a8f71a1528e2d26fa4a1c628e97d4e650324106277556"
+    },
+    {
+      "file": "header.php",
+      "themePath": "header.php",
+      "bytes": 1684,
+      "sha256": "0d3c5b93722f228c5cff24ecbebb051fe9df7c58d3094cb92c14c02dd32a5b21"
+    },
+    {
+      "file": "index.php",
+      "themePath": "index.php",
+      "bytes": 1014,
+      "sha256": "952d79059d5019a7482a1b7ec924e9128ff2a1ed5c8394cf258abb05a563789c"
+    },
+    {
+      "file": "page-about.php",
+      "themePath": "page-about.php",
+      "bytes": 6340,
+      "sha256": "4524192a8e7ca88cfdefb35a20b2c26c0dc8519b6c86b5beb34931a0a99384f7"
+    },
+    {
+      "file": "page-contact.php",
+      "themePath": "page-contact.php",
+      "bytes": 4982,
+      "sha256": "a0be591e51a0921af4cbe79672a21fdbf997ed8461c8bf5b53a3dedbf2da566a"
+    },
+    {
+      "file": "page-privacy.php",
+      "themePath": "page-privacy.php",
+      "bytes": 6036,
+      "sha256": "b0dd8b394eab928848724024f671269dc7c760da553a7b24fa70308b2d7f00ca"
+    },
+    {
+      "file": "page-services.php",
+      "themePath": "page-services.php",
+      "bytes": 11482,
+      "sha256": "8850da471fca8aff443c04779aca31d4e9c0660f6bf909c9f9c6e0e2cfc01363"
+    },
+    {
+      "file": "page-terms.php",
+      "themePath": "page-terms.php",
+      "bytes": 9247,
+      "sha256": "92950bc8033171aabc51bf483d0a5bd5d514e0096643dddd6f9299604490f6a9"
+    },
+    {
+      "file": "page.php",
+      "themePath": "page.php",
+      "bytes": 451,
+      "sha256": "7cc236dd35d04cdedace85e7bfed99ca7f2252609c7b4134cee812d2d0400622"
+    }
+  ]
+}

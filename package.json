@@ -1,0 +1,17 @@
+{
+  "name": "obsidiana-tokenbridge-2027",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Development preview and business workspace for Obsidiana TokenBridge",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "node setup.mjs",
+    "dev": "node preview.mjs",
+    "start": "node preview.mjs",
+    "check": "node check.mjs",
+    "test": "node check.mjs",
+    "build": "node build.mjs",
+    "theme:prepare": "node prepare-theme.mjs"
+  }
+}
